@@ -1,0 +1,13 @@
+method,dataset,model_name,n_samples,online_round,generation_batch,temperature_base,rounds,epochs,batch_size,lr,lora_rank,lora_alpha,pretrained_path,unlearned_round,gpu_memory_utilization,seed
+direct_sampling_vllm,infinite_chats,Qwen/Qwen3-8B,10,5,32,1.75,1,2,1,1e-3,16,32,None,None,0.94,0
+direct_sampling_vllm,infinite_chats,Qwen/Qwen3-8B,10,5,32,1.75,1,2,1,1e-3,16,32,None,None,0.94,1
+direct_sampling_vllm,infinite_chats,Qwen/Qwen3-8B,10,5,32,1.75,1,2,1,1e-3,16,32,None,None,0.94,2
+direct_sampling_vllm,infinite_chats,Qwen/Qwen3-4B,10,5,32,1.75,1,2,1,1e-3,16,32,None,None,0.94,0
+direct_sampling_vllm,infinite_chats,Qwen/Qwen3-4B,10,5,32,1.75,1,2,1,1e-3,16,32,None,None,0.94,1
+direct_sampling_vllm,infinite_chats,Qwen/Qwen3-4B,10,5,32,1.75,1,2,1,1e-3,16,32,None,None,0.94,2
+direct_sampling_vllm,novelty_bench,Qwen/Qwen3-8B,10,5,32,1.75,1,2,1,1e-3,16,32,None,None,0.94,0
+direct_sampling_vllm,novelty_bench,Qwen/Qwen3-8B,10,5,32,1.75,1,2,1,1e-3,16,32,None,None,0.94,1
+direct_sampling_vllm,novelty_bench,Qwen/Qwen3-8B,10,5,32,1.75,1,2,1,1e-3,16,32,None,None,0.94,2
+direct_sampling_vllm,novelty_bench,Qwen/Qwen3-4B,10,5,32,1.75,1,2,1,1e-3,16,32,None,None,0.94,0
+direct_sampling_vllm,novelty_bench,Qwen/Qwen3-4B,10,5,32,1.75,1,2,1,1e-3,16,32,None,None,0.94,1
+direct_sampling_vllm,novelty_bench,Qwen/Qwen3-4B,10,5,32,1.75,1,2,1,1e-3,16,32,None,None,0.94,2

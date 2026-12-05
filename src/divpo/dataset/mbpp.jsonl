@@ -1,0 +1,100 @@
+{"prompt": "def max_chain_length(arr, n): \n    \"\"\"Write a function to find the longest chain which can be formed from the given set of pairs.\"\"\"\n"}
+{"prompt": "def first_repeated_char(str1):\n    \"\"\"Write a python function to find the first repeated character in a given string.\"\"\"\n"}
+{"prompt": "def get_ludic(n):\n    \"\"\"Write a function to get a lucid number smaller than or equal to n.\"\"\"\n"}
+{"prompt": "def reverse_words(s):\n    \"\"\"Write a function to reverse words in a given string.\"\"\"\n"}
+{"prompt": "def prime_num(num):\n    \"\"\"Write a function to check if the given integer is a prime number.\"\"\"\n"}
+{"prompt": "def radian_degree(degree):\n    \"\"\"Write a function to convert degrees to radians.\"\"\"\n"}
+{"prompt": "def find_literals(text, pattern):\n    \"\"\"Write a function to search a literals string in a string and also find the location within the original string where the pattern occurs by using regex.\"\"\"\n"}
+{"prompt": "def bell_Number(n): \n    \"\"\"Write a python function to find nth bell number.\"\"\"\n"}
+{"prompt": "def floor_Min(A,B,N):\n    \"\"\"Write a python function to find minimum possible value for the given periodic function.\"\"\"\n"}
+{"prompt": "def remove_kth_element(list1, L):\n    \"\"\"Write a python function to remove the k'th element from a given list.\"\"\"\n"}
+{"prompt": "def max_of_nth(test_list, N):\n    \"\"\"Write a function to find the maximum of nth column from the given tuple list.\"\"\"\n"}
+{"prompt": "def merge(lst):  \n    \"\"\"Write a python function to merge the first and last elements separately in a list of lists.\"\"\"\n"}
+{"prompt": "def maximum_value(test_list):\n    \"\"\"Write a function to find the maximum value in record list as tuple attribute in the given tuple list.\"\"\"\n"}
+{"prompt": "def cummulative_sum(test_list):\n    \"\"\"Write a function to find the cumulative sum of all the values that are present in the given tuple list.\"\"\"\n"}
+{"prompt": "def average_tuple(nums):\n    \"\"\"Write a function to find average value of the numbers in a given tuple of tuples.\"\"\"\n"}
+{"prompt": "def tuple_modulo(test_tup1, test_tup2):\n    \"\"\"Write a function to perfom the modulo of tuple elements in the given two tuples.\"\"\"\n"}
+{"prompt": "def min_Jumps(a, b, d): \n    \"\"\"Write a function to check for the number of jumps required of given length to reach a point of form (d, 0) from origin in a 2d plane.\"\"\"\n"}
+{"prompt": "def div_list(nums1,nums2):\n    \"\"\"Write a function to divide two lists using map and lambda function.\"\"\"\n"}
+{"prompt": "def move_num(test_str):\n    \"\"\"Write a function to move all the numbers in it to the given string.\"\"\"\n"}
+{"prompt": "def largest_subset(a, n):\n    \"\"\"Write a function to find the largest subset where each pair is divisible.\"\"\"\n"}
+{"prompt": "def increment_numerics(test_list, K):\n    \"\"\"Write a function to increment the numeric values in the given strings by k.\"\"\"\n"}
+{"prompt": "def get_median(arr1, arr2, n):\n    \"\"\"Write a function to find the median of two sorted arrays of same size.\"\"\"\n"}
+{"prompt": "def nth_nums(nums,n):\n    \"\"\"Write a function to find the n-th power of individual elements in a list using lambda function.\"\"\"\n"}
+{"prompt": "def is_upper(string):\n    \"\"\"Write a python function to convert the given string to upper case.\"\"\"\n"}
+{"prompt": "def swap_List(newList): \n    \"\"\"Write a python function to interchange first and last elements in a given list.\"\"\"\n"}
+{"prompt": "def triangle_area(r) :  \n    \"\"\"Write a python function to find the largest triangle that can be inscribed in the semicircle.\"\"\"\n"}
+{"prompt": "def find_First_Missing(array,start,end): \n    \"\"\"Write a python function to find the smallest missing number from the given array.\"\"\"\n"}
+{"prompt": "def replace_spaces(string):\n    \"\"\"Write a function to replace all spaces in the given string with character * list item * list item * list item * list item '%20'.\"\"\"\n"}
+{"prompt": "def Split(list): \n    \"\"\"Write a python function to find even numbers from a mixed list.\"\"\"\n"}
+{"prompt": "def replace_spaces(text):\n    \"\"\"Write a function to replace whitespaces with an underscore and vice versa in a given string by using regex.\"\"\"\n"}
+{"prompt": "def move_zero(num_list):\n    \"\"\"Write a python function to move all zeroes to the end of the given list.\"\"\"\n"}
+{"prompt": "def pair_OR_Sum(arr,n) : \n    \"\"\"Write a python function to find the sum of xor of all pairs of numbers in the given array.\"\"\"\n"}
+{"prompt": "def even_Power_Sum(n): \n    \"\"\"Write a python function to find the sum of fourth power of first n even natural numbers.\"\"\"\n"}
+{"prompt": "def heap_sort(iterable):\n    \"\"\"Write a function to push all values into a heap and then pop off the smallest values one at a time.\"\"\"\n"}
+{"prompt": "def Check_Solution(a,b,c): \n    \"\"\"Write a python function to check if roots of a quadratic equation are reciprocal of each other or not.\"\"\"\n"}
+{"prompt": "def noprofit_noloss(actual_cost,sale_amount): \n    \"\"\"Write a function to check whether the given amount has no profit and no loss\"\"\"\n"}
+{"prompt": "def wind_chill(v,t):\n    \"\"\"Write a function to calculate wind chill index.\"\"\"\n"}
+{"prompt": "def sample_nam(sample_names):\n    \"\"\"Write a function to sum the length of the names of a given list of names after removing the names that start with a lowercase letter.\"\"\"\n"}
+{"prompt": "def remove_parenthesis(items):\n    \"\"\"Write a function to remove the parenthesis area in a string.\"\"\"\n"}
+{"prompt": "def is_nonagonal(n): \n    \"\"\"Write a function to find the nth nonagonal number.\"\"\"\n"}
+{"prompt": "def remove_similar_row(test_list):\n    \"\"\"Write a function to remove similar rows from the given tuple matrix.\"\"\"\n"}
+{"prompt": "def text_match_wordz_middle(text):\n    \"\"\"Write a function that matches a word containing 'z', not at the start or end of the word.\"\"\"\n"}
+{"prompt": "def reverse_Array_Upto_K(input, k): \n    \"\"\"Write a python function to reverse an array upto a given position.\"\"\"\n"}
+{"prompt": "def No_of_cubes(N,K):\n    \"\"\"Write a python function to count number of cubes of size k in a cube of size n.\"\"\"\n"}
+{"prompt": "def split_upperstring(text):\n    \"\"\"Write a function to split a string at uppercase letters.\"\"\"\n"}
+{"prompt": "def exchange_elements(lst):\n    \"\"\"Write a function to exchange the position of every n-th value with (n+1)th value and (n+1)th value with n-th value in a given list.\"\"\"\n"}
+{"prompt": "def sum_Range_list(nums, m, n):                                                                                                                                                                                                \n    \"\"\"Write a python function to calculate the sum of the numbers in a list between the indices of a specified range.\"\"\"\n"}
+{"prompt": "def are_Equal(arr1,arr2,n,m):\n    \"\"\"Write a python function to check whether the given two arrays are equal or not.\"\"\"\n"}
+{"prompt": "def check_subset(test_tup1, test_tup2):\n    \"\"\"Write a function to check if one tuple is a subset of another tuple.\"\"\"\n"}
+{"prompt": "def matrix_to_list(test_list):\n    \"\"\"Write a function to flatten the given tuple matrix into the tuple list with each tuple representing each column.\"\"\"\n"}
+{"prompt": "def grouping_dictionary(l):\n    \"\"\"Write a function to group a sequence of key-value pairs into a dictionary of lists using collections module.\"\"\"\n"}
+{"prompt": "def rectangle_perimeter(l,b):\n    \"\"\"Write a function to find the perimeter of a rectangle.\"\"\"\n"}
+{"prompt": "def fifth_Power_Sum(n) : \n    \"\"\"Write a python function to find the sum of fifth power of n natural numbers.\"\"\"\n"}
+{"prompt": "def find_Min_Sum(a,b,n): \n    \"\"\"Write a python function to find the minimum sum of absolute differences of two arrays.\"\"\"\n"}
+{"prompt": "def first_Digit(n) : \n    \"\"\"Write a python function to find the first digit in factorial of a given number.\"\"\"\n"}
+{"prompt": "def max_occurrences(list1):\n    \"\"\"Write a function to find the item with maximum occurrences in a given list.\"\"\"\n"}
+{"prompt": "def Repeat(x): \n    \"\"\"Write a python function to print duplicants from a list of integers.\"\"\"\n"}
+{"prompt": "def find_Points(l1,r1,l2,r2): \n    \"\"\"Write a python function to choose points from two ranges such that no point lies in both the ranges.\"\"\"\n"}
+{"prompt": "def max_sum_of_three_consecutive(arr, n): \n    \"\"\"Write a function to find the maximum sum that can be formed which has no three consecutive elements present.\"\"\"\n"}
+{"prompt": "def sorted_dict(dict1):\n    \"\"\"Write a function to sort a list in a dictionary.\"\"\"\n"}
+{"prompt": "def find_max_val(n, x, y): \n    \"\"\"Write a function to find the largest possible value of k such that k modulo x is y.\"\"\"\n"}
+{"prompt": "def average_Even(n) : \n    \"\"\"Write a python function to find the average of even numbers till a given even number.\"\"\"\n"}
+{"prompt": "def move_last(num_list):\n    \"\"\"Write a python function to shift first element to the end of given list.\"\"\"\n"}
+{"prompt": "def count_char(string,char):\n    \"\"\"Write a function to count occurrence of a character in a string.\"\"\"\n"}
+{"prompt": "def Check_Vow(string, vowels): \n    \"\"\"Write a python function to count number of vowels in the string.\"\"\"\n"}
+{"prompt": "def replace(string, char): \n    \"\"\"Write a python function to replace multiple occurence of character by single.\"\"\"\n"}
+{"prompt": "def check_IP(Ip): \n    \"\"\"Write a function to check whether the given ip address is valid or not using regex.\"\"\"\n"}
+{"prompt": "def decreasing_trend(nums):\n    \"\"\"Write a python function to check whether a sequence of numbers has a decreasing trend or not.\"\"\"\n"}
+{"prompt": "def max_of_three(num1,num2,num3): \n    \"\"\"Write a function to find maximum of three numbers.\"\"\"\n"}
+{"prompt": "def convert(list): \n    \"\"\"Write a python function to convert a list of multiple integers into a single integer.\"\"\"\n"}
+{"prompt": "def remove_duplicate(string):\n    \"\"\"Write a function to remove duplicate words from a given string using collections module.\"\"\"\n"}
+{"prompt": "def sum_nums(x, y,m,n):\n    \"\"\"Write a function to add two integers. however, if the sum is between the given range it will return 20.\"\"\"\n"}
+{"prompt": "def remove_extra_char(text1):\n    \"\"\"Write a function to remove everything except alphanumeric characters from the given string by using regex.\"\"\"\n"}
+{"prompt": "def validity_triangle(a,b,c):\n    \"\"\"Write a function to check if the triangle is valid or not.\"\"\"\n"}
+{"prompt": "def remove_spaces(str1):\n    \"\"\"Write a python function to remove spaces from a given string.\"\"\"\n"}
+{"prompt": "def access_key(ditionary,key):\n    \"\"\"Write a function to access dictionary key’s element by index.\"\"\"\n"}
+{"prompt": "def increasing_trend(nums):\n    \"\"\"Write a python function to check whether a sequence of numbers has an increasing trend or not.\"\"\"\n"}
+{"prompt": "def smallest_Divisor(n): \n    \"\"\"Write a python function to find the smallest prime divisor of a number.\"\"\"\n"}
+{"prompt": "def mul_list(nums1,nums2):\n    \"\"\"Write a function to multiply two lists using map and lambda function.\"\"\"\n"}
+{"prompt": "def sum_Square(n) : \n    \"\"\"Write a python function to check whether the given number can be represented by sum of two squares or not.\"\"\"\n"}
+{"prompt": "def count_Char(str,x): \n    \"\"\"Write a python function to count occurences of a character in a repeated string.\"\"\"\n"}
+{"prompt": "def sum_Of_Primes(n): \n    \"\"\"Write a python function to find sum of prime numbers between 1 to n.\"\"\"\n"}
+{"prompt": "def freq_element(test_tup):\n    \"\"\"Write a function to find the frequency of each element in the given list.\"\"\"\n"}
+{"prompt": "def recur_gcd(a, b):\n    \"\"\"Write a function to find the greatest common divisor (gcd) of two integers by using recursion.\"\"\"\n"}
+{"prompt": "def len_complex(a,b):\n    \"\"\"Write a function to get the length of a complex number.\"\"\"\n"}
+{"prompt": "def min_jumps(arr, n):\n    \"\"\"## write a function to find the minimum number of jumps to reach the end of the array for the given array of integers where each element represents the max number of steps that can be made forward from that element. > indented block > indented block\"\"\"\n"}
+{"prompt": "def mul_consecutive_nums(nums):\n    \"\"\"Write a function to multiply consecutive numbers of a given list.\"\"\"\n"}
+{"prompt": "def group_element(test_list):\n    \"\"\"Write a function to group the 1st elements on the basis of 2nd elements in the given tuple list.\"\"\"\n"}
+{"prompt": "def last_Two_Digits(N): \n    \"\"\"Write a python function to find the last two digits in factorial of a given number.\"\"\"\n"}
+{"prompt": "def remove_multiple_spaces(text1):\n    \"\"\"Write a function to remove multiple spaces in a string by using regex.\"\"\"\n"}
+{"prompt": "def extract_unique(test_dict):\n    \"\"\"Write a function to extract unique values from the given dictionary values.\"\"\"\n"}
+{"prompt": "def check_greater(test_tup1, test_tup2):\n    \"\"\"Write a function to check if each element of the second tuple is greater than its corresponding index in the first tuple.\"\"\"\n"}
+{"prompt": "def zip_list(list1,list2):  \n    \"\"\"Write a function to zip two given lists of lists.\"\"\"\n"}
+{"prompt": "def count_even(array_nums):\n    \"\"\"Write a function to find number of even elements in the given list using lambda function.\"\"\"\n"}
+{"prompt": "def sort_dict_item(test_dict):\n    \"\"\"Write a function to sort dictionary items by tuple product of keys for the given dictionary with tuple keys.\"\"\"\n"}
+{"prompt": "def min_Swaps(str1,str2) : \n    \"\"\"Write a python function to find the minimum number of swaps required to convert one binary string to another.\"\"\"\n"}
+{"prompt": "def count_range_in_list(li, min, max):\n    \"\"\"Write a function to count the number of elements in a list which are within a specific range.\"\"\"\n"}
+{"prompt": "def equilibrium_index(arr):\n    \"\"\"Write a function to find the equilibrium index of the given array.\"\"\"\n"}
+{"prompt": "def is_key_present(d,x):\n    \"\"\"Write a function to check whether the given key is present in the dictionary or not.\"\"\"\n"}
+{"prompt": "def harmonic_sum(n):\n    \"\"\"Write a function to calculate the harmonic sum of n-1.\"\"\"\n"}

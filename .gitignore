@@ -1,0 +1,15 @@
+.env
+__pycache__
+outputs/
+adapters/
+.venv3.10
+latex/
+qwen3-8b-divpo-rho03/
+qwen3-8b-divpo-rho03-lr1e-6/
+novelty-bench-qwen3-8b-divpo-rho03-lr1e-6
+responses.json
+checkpoints/
+**/divpo/responses
+**/divpo/pairs
+**/divpo/rewards
+assets/

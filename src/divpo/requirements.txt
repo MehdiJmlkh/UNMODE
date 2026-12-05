@@ -1,0 +1,7 @@
+torch
+tqdm
+datasets
+transformers
+vllm
+trl
+peft
