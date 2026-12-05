@@ -13,6 +13,9 @@ python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
+## Quick Start
+
+The scripts for running different methods and evaluation are provided in the [`scripts/`](scripts/) directory. Each script corresponds to a particular experimental setup or evaluation procedure.
 
 ## Acknowledgements
 
